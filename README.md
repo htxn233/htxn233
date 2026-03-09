@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Ny 👋
 
-<!--
-**htxn233/htxn233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year Software Engineering student interested in Backend Development.
 
-Here are some ideas to get you started:
+## Skills
+- Technical: Java (Android), Flutter (Dart), C# (.NET Web API), Firebase, Python, RESTful APIs
+- Database: SQL (MySQL, SQL Server), NoSQL (MongoDB)
+- Architecture: MVVM, SOLID Principles, Design Patterns, Microservices
+- Frameworks/Tools: Spring Boot, Git, Postman, Swagger, Docker
+- Languages: English (5.5 IELTS 2023)
+- Others: OOP, SOLID Principles, and Design Patterns
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Contact
+Email: hoangthixuanny@email.com
+LinkedIn: www.linkedin.com/in/htxn233
